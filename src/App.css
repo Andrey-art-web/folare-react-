@@ -86,3 +86,60 @@ header {
   background-color: #ccc;
   cursor: not-allowed;
 }
+
+/* =========================================
+   СТИЛИ ДЛЯ БАННЕРА ИЗ FIGMA
+   ========================================= */
+
+.hero-section {
+  background-image: url('/hero.png'); /* Берем картинку из папки public */
+  background-size: cover;             /* Картинка заполняет весь блок */
+  background-position: center right;  /* Сдвигаем машину вправо */
+  background-repeat: no-repeat;
+  height: 100vh;                      /* Высота на весь экран */
+  width: 100%;
+  display: flex;
+  align-items: center;                /* Центрируем текст по вертикали */
+  padding-left: 10%;                  /* Отступ слева для текста */
+  box-sizing: border-box;
+  margin-bottom: 40px;                /* Отступ до каталога */
+}
+
+.hero-content {
+  max-width: 600px;
+  z-index: 2;
+}
+
+.hero-content h1 {
+  font-size: 56px;
+  color: white;
+  margin-bottom: 15px;
+  line-height: 1.1;
+  text-shadow: 2px 2px 4px rgba(0,0,0,0.7); /* Тень для читаемости */
+}
+
+.hero-content p {
+  font-size: 20px;
+  color: #cccccc;
+  margin-bottom: 30px;
+  line-height: 1.5;
+  text-shadow: 1px 1px 3px rgba(0,0,0,0.7);
+}
+
+/* Стили для кнопки на баннере */
+.cta-button {
+  padding: 15px 30px;
+  background-color: #42b883;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 18px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.3);
+}
+
+.cta-button:hover {
+  background-color: #35495e;
+}
