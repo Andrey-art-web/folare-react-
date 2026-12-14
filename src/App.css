@@ -92,22 +92,29 @@ header {
    ========================================= */
 
 .hero-section {
-  background-image: url('/hero.png'); /* Берем картинку из папки public */
-  background-size: cover;             /* Картинка заполняет весь блок */
-  background-position: center right;  /* Сдвигаем машину вправо */
+  background-image: url('/hero.png');
+  background-size: cover;
+  background-position: center right;
   background-repeat: no-repeat;
-  height: 100vh;                      /* Высота на весь экран */
+  height: 100vh;
   width: 100%;
   display: flex;
-  align-items: center;                /* Центрируем текст по вертикали */
-  padding-left: 10%;                  /* Отступ слева для текста */
+  /* Прижимаем контент к самому верху */
+  align-items: flex-start; 
+  padding-left: 5%; 
+  padding-top: 20px; /* Небольшой отступ от верхнего края */
   box-sizing: border-box;
-  margin-bottom: 40px;                /* Отступ до каталога */
+  margin-bottom: 40px;
 }
 
 .hero-content {
-  max-width: 600px;
+  max-width: 500px;
   z-index: 2;
+  text-align: left;
+  /* Убираем фон и размытие — только текст и кнопка */
+  background: transparent; 
+  padding: 0; 
+  border: none;
 }
 
 .hero-content h1 {
@@ -142,4 +149,21 @@ header {
 
 .cta-button:hover {
   background-color: #35495e;
+}
+
+.filters {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.search-input, .price-input {
+  padding: 10px;
+  font-size: 16px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+.search-input {
+  flex: 1; /* Поле поиска занимает больше места */
 }
